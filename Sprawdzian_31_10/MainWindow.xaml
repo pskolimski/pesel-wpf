@@ -1,0 +1,51 @@
+﻿<Window x:Class="Sprawdzian_31_10.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Sprawdzian_31_10"
+        mc:Ignorable="d"
+        Background="AliceBlue"
+        Title="PESEL Analyzer - Patryk Skolimowski" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0 , 30">
+            <Label Content="PESEL Analyzer" HorizontalAlignment="Center" FontSize="28" FontWeight="Bold"
+                   Margin="0, 0, 0, 15" />
+            <DockPanel>
+                <Label Content="Numer PESEL: " />
+                <TextBox Width="300" x:Name="UserInputTextBox" />
+                <Button Content="Sprawdź" Click="CheckPesel_ButtonClick" Background="CornflowerBlue" Padding="15, 0" Margin="15, 0, 0, 0" />
+            </DockPanel>
+        </StackPanel>
+
+        <StackPanel Grid.Row="1" HorizontalAlignment="Center" Width="500" VerticalAlignment="Center" Background="White">
+            <DockPanel Margin="10, 5">
+                <Label Content="Płeć:" />
+                <Label Content="" x:Name="GenderLabel" />
+            </DockPanel>
+            <DockPanel Margin="10, 5">
+                <Label Content="Data urodzenia:" />
+                <Label Content="" x:Name="DateOfBirthLabel" />
+            </DockPanel>
+            <DockPanel Margin="10, 5">
+                <Label Content="Wiek:" />
+                <Label Content="" x:Name="AgeLabel" />
+            </DockPanel>
+            <DockPanel Margin="10, 5">
+                <Label Content="Suma kontrolna:" />
+                <Label Content="" x:Name="SumLabel" />
+            </DockPanel>
+        </StackPanel>
+        
+        <DockPanel Grid.Row="2" HorizontalAlignment="Center" Margin="0, 20">
+            <Button Content="Zapisz wynik do pliku" Click="SaveToFileButton_Click" Margin="0, 0, 5, 0" Padding="15, 5" Background="CornflowerBlue" />
+            <Button Content="Wyczyść dane" Click="ClearButton_Click" Padding="15, 5" Background="IndianRed" />
+        </DockPanel>
+    </Grid>
+</Window>
